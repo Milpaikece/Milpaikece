@@ -10,16 +10,10 @@
 
 I'm a software engineering student. I mostly work with Python, Flutter/Dart, and web projects. I also enjoy UI/UX, design, and video editing.
 
-## Recent projects
+## Recent Projects
 
 <!-- PROJECTS:START -->
-| Project | Description | Language | Updated |
-|:---|:---|:---|:---|
-| [**fotokitablur**](https://github.com/Milpaikece/fotokitablur) | dipake pas open house rpl, alhamdulillah mayan rame gara2 memang lgi trend owkwkw | CSS | 2026-12-30 |
-| [**somethingthatexist**](https://github.com/Milpaikece/somethingthatexist) | - | HTML | 2026-11-04 |
-| [**skillsbuild-cerftificate**](https://github.com/Milpaikece/skillsbuild-cerftificate) | - | - | 2026-11-02 |
-| [**peminjaman-barang**](https://github.com/Milpaikece/peminjaman-barang) | - | Blade | 2026-08-31 |
-| [**RMD-TRA**](https://github.com/Milpaikece/RMD-TRA) | Eight Gemini sub-agents + a deterministic Python verification layer that recomputes every critical figure, validated on real transportation-engineering theses. | Python | 2026-07-05 |
+_Loading recent projects..._
 <!-- PROJECTS:END -->
 
 ## Dev Stack
@@ -28,16 +22,19 @@ I'm a software engineering student. I mostly work with Python, Flutter/Dart, and
   <img src="https://skillicons.dev/icons?i=python,dart,flutter,html,css,js,nodejs,php,laravel,docker,git" alt="Python, Dart, Flutter, HTML, CSS, JavaScript, Node.js, PHP, Laravel, Docker, Git">
 </p>
 
-## Creative Tools
+## Creative tools
 
 <p align="center">
-  <img src="https://img.shields.io/badge/DaVinci%20Resolve-0284c7?style=for-the-badge&amp;logo=davinciresolve&amp;logoColor=white" alt="DaVinci Resolve">
-  <img src="https://img.shields.io/badge/CapCut-0284c7?style=for-the-badge" alt="CapCut">
-  <img src="https://img.shields.io/badge/After%20Effects-0284c7?style=for-the-badge" alt="After Effects">
-  <img src="https://img.shields.io/badge/Premiere%20Pro-0284c7?style=for-the-badge" alt="Premiere Pro">
+  <img src="https://api.iconify.design/simple-icons/davinciresolve.svg?color=%230ea5e9" width="48" height="48" alt="DaVinci Resolve" title="DaVinci Resolve">
+  &nbsp;
+  <img src="https://api.iconify.design/arcticons/capcut.svg?color=%230ea5e9" width="48" height="48" alt="CapCut" title="CapCut">
+  &nbsp;
+  <img src="https://api.iconify.design/skill-icons/aftereffects.svg" width="48" height="48" alt="After Effects" title="After Effects">
+  &nbsp;
+  <img src="https://api.iconify.design/skill-icons/premiere.svg" width="48" height="48" alt="Premiere Pro" title="Premiere Pro">
 </p>
 
-## GitHub activity
+## GitHub Activity
 
 <p align="center">
 <picture>
