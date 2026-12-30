@@ -1,0 +1,56 @@
+name: Recent Projects
+
+on:
+  schedule:
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/projects.yml", "README.md"]
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update README
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import html, json, os, re, urllib.request
+
+          owner = os.environ["OWNER"]
+          req = urllib.request.Request(
+              f"https://api.github.com/users/{owner}/repos?sort=pushed&per_page=100",
+              headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"]})
+          repos = json.load(urllib.request.urlopen(req))
+          repos = [r for r in repos
+                   if not r["fork"] and not r["private"] and r["name"].lower() != owner.lower()][:5]
+
+          def clean(text):
+              return html.escape(" ".join(text.split())).replace("|", "&#124;")
+
+          rows = ["| Project | Description | Language | Updated |", "|:---|:---|:---|:---|"]
+          for r in repos:
+              rows.append(f"| [**{r['name']}**]({r['html_url']}) | {clean(r['description'] or '-')} "
+                          f"| {r['language'] or '-'} | {r['pushed_at'][:10]} |")
+
+          readme = open("README.md", encoding="utf-8").read()
+          block = "<!-- PROJECTS:START -->\n" + "\n".join(rows) + "\n<!-- PROJECTS:END -->"
+          readme = re.sub(r"<!-- PROJECTS:START -->.*?<!-- PROJECTS:END -->",
+                          lambda m: block, readme, flags=re.S)
+          open("README.md", "w", encoding="utf-8").write(readme)
+          PY
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Update recent projects" && git push)
