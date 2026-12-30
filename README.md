@@ -33,7 +33,7 @@ I'm a software engineering student. I mostly work with Python, Flutter/Dart, and
 <p align="center">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DaVinci_Resolve_Studio.png?width=96" width="48" height="48" alt="DaVinci Resolve" title="DaVinci Resolve">
   &nbsp;
-  <img src="./assets/capcut.png" width="48" height="48" alt="CapCut" title="CapCut">&nbsp;
+  <img src="./assets/capcutlogo.png" width="48" height="48" alt="CapCut" title="CapCut">&nbsp;
   <img src="https://api.iconify.design/skill-icons/aftereffects.svg" width="48" height="48" alt="After Effects" title="After Effects">
   &nbsp;
   <img src="https://api.iconify.design/skill-icons/premiere.svg" width="48" height="48" alt="Premiere Pro" title="Premiere Pro">
