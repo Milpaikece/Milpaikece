@@ -10,19 +10,26 @@
 
 I'm a software engineering student. I mostly work with Python, Flutter/Dart, and web projects. I also enjoy UI/UX, design, and video editing.
 
-## Projects
+## Recent projects
 
-| Project | Description | Tech |
-|:---|:---|:---|
-| Maze Game | A simple maze game | Python |
-| Clicker Game | A small clicker game | Python |
-| Tes Ruffier | A Ruffier fitness test calculator | Python |
-| Peminjaman Barang | A web-based item borrowing system | Laravel, Blade |
-| Flutter Projects | UI and mobile experiments | Flutter, Dart |
+<!-- PROJECTS:START -->
+_Loading recent projects..._
+<!-- PROJECTS:END -->
 
-## Tools
+## Dev Stack
 
-<img src="https://skillicons.dev/icons?i=python,dart,flutter,html,css,js,php,laravel,git,github,vscode" alt="Python, Dart, Flutter, HTML, CSS, JavaScript, PHP, Laravel, Git, GitHub, VS Code">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,dart,flutter,html,css,js,nodejs,php,laravel,docker,git" alt="Python, Dart, Flutter, HTML, CSS, JavaScript, Node.js, PHP, Laravel, Docker, Git">
+</p>
+
+## Creative Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DaVinci%20Resolve-0284c7?style=for-the-badge&amp;logo=davinciresolve&amp;logoColor=white" alt="DaVinci Resolve">
+  <img src="https://img.shields.io/badge/CapCut-0284c7?style=for-the-badge" alt="CapCut">
+  <img src="https://img.shields.io/badge/After%20Effects-0284c7?style=for-the-badge" alt="After Effects">
+  <img src="https://img.shields.io/badge/Premiere%20Pro-0284c7?style=for-the-badge" alt="Premiere Pro">
+</p>
 
 ## GitHub activity
 
