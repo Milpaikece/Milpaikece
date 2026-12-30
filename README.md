@@ -10,7 +10,7 @@
 
 I'm a software engineering student. I mostly work with Python, Flutter/Dart, and web projects. I also enjoy UI/UX, design, and video editing.
 
-## Recent projects
+## Recent Projects
 
 <!-- PROJECTS:START -->
 | Project | Description | Language | Updated |
@@ -22,13 +22,13 @@ I'm a software engineering student. I mostly work with Python, Flutter/Dart, and
 | [**RMD-TRA**](https://github.com/Milpaikece/RMD-TRA) | Eight Gemini sub-agents + a deterministic Python verification layer that recomputes every critical figure, validated on real transportation-engineering theses. | Python | 2026-07-05 |
 <!-- PROJECTS:END -->
 
-## Tech stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,dart,flutter,html,css,js,nodejs,php,laravel,docker,git" alt="Python, Dart, Flutter, HTML, CSS, JavaScript, Node.js, PHP, Laravel, Docker, Git">
 </p>
 
-## Creative tools
+## Creative Tools
 
 <p align="center">
   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DaVinci_Resolve_Studio.png?width=96" width="48" height="48" alt="DaVinci Resolve" title="DaVinci Resolve">
@@ -40,7 +40,7 @@ I'm a software engineering student. I mostly work with Python, Flutter/Dart, and
   <img src="https://api.iconify.design/skill-icons/premiere.svg" width="48" height="48" alt="Premiere Pro" title="Premiere Pro">
 </p>
 
-## GitHub activity
+## GitHub Activity
 
 <p align="center">
 <picture>
