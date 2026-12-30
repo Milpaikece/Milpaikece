@@ -13,7 +13,13 @@ I'm a software engineering student. I mostly work with Python, Flutter/Dart, and
 ## Recent projects
 
 <!-- PROJECTS:START -->
-_Loading recent projects..._
+| Project | Description | Language | Updated |
+|:---|:---|:---|:---|
+| [**fotokitablur**](https://github.com/Milpaikece/fotokitablur) | dipake pas open house rpl, alhamdulillah mayan rame gara2 memang lgi trend owkwkw | CSS | 2026-12-30 |
+| [**somethingthatexist**](https://github.com/Milpaikece/somethingthatexist) | - | HTML | 2026-11-04 |
+| [**skillsbuild-cerftificate**](https://github.com/Milpaikece/skillsbuild-cerftificate) | - | - | 2026-11-02 |
+| [**peminjaman-barang**](https://github.com/Milpaikece/peminjaman-barang) | - | Blade | 2026-08-31 |
+| [**RMD-TRA**](https://github.com/Milpaikece/RMD-TRA) | Eight Gemini sub-agents + a deterministic Python verification layer that recomputes every critical figure, validated on real transportation-engineering theses. | Python | 2026-07-05 |
 <!-- PROJECTS:END -->
 
 ## Dev Stack
