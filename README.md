@@ -13,13 +13,7 @@ I'm a software engineering student. I mostly work with Python, Flutter/Dart, and
 ## Recent projects
 
 <!-- PROJECTS:START -->
-| Project | Description | Language | Updated |
-|:---|:---|:---|:---|
-| [**fotokitablur**](https://github.com/Milpaikece/fotokitablur) | dipake pas open house rpl, alhamdulillah mayan rame gara2 memang lgi trend owkwkw | CSS | 2026-12-30 |
-| [**somethingthatexist**](https://github.com/Milpaikece/somethingthatexist) | - | HTML | 2026-11-04 |
-| [**skillsbuild-cerftificate**](https://github.com/Milpaikece/skillsbuild-cerftificate) | - | - | 2026-11-02 |
-| [**peminjaman-barang**](https://github.com/Milpaikece/peminjaman-barang) | - | Blade | 2026-08-31 |
-| [**RMD-TRA**](https://github.com/Milpaikece/RMD-TRA) | Eight Gemini sub-agents + a deterministic Python verification layer that recomputes every critical figure, validated on real transportation-engineering theses. | Python | 2026-07-05 |
+_Loading recent projects..._
 <!-- PROJECTS:END -->
 
 ## Tech stack
@@ -31,16 +25,14 @@ I'm a software engineering student. I mostly work with Python, Flutter/Dart, and
 ## Creative tools
 
 <p align="center">
-  <img src="https://img.icons8.com/color/96/davinci-resolve.png" width="48" height="48" alt="DaVinci Resolve" title="DaVinci Resolve">
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DaVinci_Resolve_Studio.png?width=96" width="48" height="48" alt="DaVinci Resolve" title="DaVinci Resolve">
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/capcut-light.svg"><img src="https://cdn.jsdelivr.net/gh/selfhst/icons/svg/capcut-dark.svg" width="48" height="48" alt="CapCut" title="CapCut"></picture>
+  <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Capcut-icon.png?width=96" width="48" height="48" alt="CapCut" title="CapCut">
   &nbsp;
   <img src="https://api.iconify.design/skill-icons/aftereffects.svg" width="48" height="48" alt="After Effects" title="After Effects">
   &nbsp;
   <img src="https://api.iconify.design/skill-icons/premiere.svg" width="48" height="48" alt="Premiere Pro" title="Premiere Pro">
 </p>
-
-<p align="center"><sub>DaVinci Resolve icon by <a href="https://icons8.com">Icons8</a></sub></p>
 
 ## GitHub activity
 
