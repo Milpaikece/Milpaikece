@@ -22,7 +22,7 @@ I'm a software engineering student. I mostly work with Python, Flutter/Dart, and
 | [**RMD-TRA**](https://github.com/Milpaikece/RMD-TRA) | Eight Gemini sub-agents + a deterministic Python verification layer that recomputes every critical figure, validated on real transportation-engineering theses. | Python | 2026-07-05 |
 <!-- PROJECTS:END -->
 
-## Tech Stack
+## Dev Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,dart,flutter,html,css,js,nodejs,php,laravel,docker,git" alt="Python, Dart, Flutter, HTML, CSS, JavaScript, Node.js, PHP, Laravel, Docker, Git">
