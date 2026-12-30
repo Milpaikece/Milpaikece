@@ -1,217 +1,48 @@
-<div align="center">
-
-# 👋 HEY, I'M **EMILIO**
-
-### `RPL STUDENT` · `DEVELOPER` · `CREATIVE EXPLORER`
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=180&section=header&text=MILPAIKECE&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=Build%20%E2%80%A2%20Break%20%E2%80%A2%20Learn%20%E2%80%A2%20Repeat&descAlignY=60&descSize=16"/>
-
-</div>
-
----
-
-## `01` — WHO AM I?
-
-```text
-I'm an RPL student who learns by building things.
-
-I enjoy turning ideas into actual projects,
-experimenting with different technologies,
-and figuring out why something doesn't work
-until it finally does.
-
-Currently exploring:
-→ Software Development
-→ Flutter & Dart
-→ Web Development
-→ UI / UX
-→ Creative Technology
-```
-
-<div align="center">
-
-### ⚡ `BUILDING IS HOW I LEARN`
-
-</div>
-
----
-
-## `02` — TECH STACK
-
-<div align="center">
-
-### LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=python,dart,js,html,css,php" />
-
-### FRAMEWORKS & TOOLS
-
-<img src="https://skillicons.dev/icons?i=flutter,laravel,git,github,vscode" />
-
-</div>
-
----
-
-## `03` — THINGS I BUILD
-
-<table>
-<tr>
-<td width="50%">
-
-### 📱 MOBILE
-
-Building and experimenting with mobile applications using **Flutter & Dart**.
-
-`Flutter` `Dart` `GetX`
-
-</td>
-
-<td width="50%">
-
-### 🌐 WEB
-
-Exploring frontend and backend development through school and personal projects.
-
-`HTML` `CSS` `JavaScript` `PHP`
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🐍 PYTHON
-
-Small applications, experiments, games, and programming exercises.
-
-`Python` `Logic` `Algorithms`
-
-</td>
-
-<td width="50%">
-
-### 🎨 CREATIVE
-
-Combining technology with design, video, and visual content.
-
-`UI/UX` `Design` `Video`
-
-</td>
-</tr>
-</table>
-
----
-
-## `04` — SELECTED PROJECTS
-
-<div align="center">
-
-| PROJECT | DESCRIPTION | STACK |
-|:---:|:---|:---:|
-| 🎮 **Maze Game** | Simple maze-based game experiment | Python |
-| 🖱️ **Clicker Game** | Small clicker game project | Python |
-| 🧪 **Tes Ruffier** | Programming & calculation project | Python |
-| 📦 **Peminjaman Barang** | Web-based borrowing system | Blade |
-| 📱 **Flutter Projects** | Mobile UI & programming experiments | Flutter / Dart |
-
-</div>
-
-> Most of these projects started as experiments or school projects.  
-> They're not meant to be perfect — they're proof that I'm learning by actually making things.
-
----
-
-## `05` — GITHUB ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Milpaikece&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&rank_icon=github" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Milpaikece&layout=compact&theme=transparent&hide_border=true&title_color=58a6ff&text_color=8b949e" height="170"/>
-
-</div>
-
----
-
-## `06` — CURRENTLY LEARNING
-
-<div align="center">
-
-| | SKILL | STATUS |
-|:---:|:---|:---:|
-| 📱 | Flutter / Dart | `████████░░` |
-| 🐍 | Python | `████████░░` |
-| 🌐 | Web Development | `███████░░░` |
-| 🎨 | UI / UX | `██████░░░░` |
-| ⚙️ | Backend | `█████░░░░░` |
-
-</div>
-
----
-
-## `07` — THE LOOP
-
-<div align="center">
-
-```text
-       ┌──────────┐
-       │   IDEA   │
-       └────┬─────┘
-            ↓
-       ┌──────────┐
-       │   BUILD  │
-       └────┬─────┘
-            ↓
-       ┌──────────┐
-       │  BREAK   │
-       └────┬─────┘
-            ↓
-       ┌──────────┐
-       │   FIX    │
-       └────┬─────┘
-            ↓
-       ┌──────────┐
-       │  LEARN   │
-       └────┬─────┘
-            │
-            └──────────────→ REPEAT
-```
-
-### **BUILD → BREAK → FIX → LEARN → REPEAT**
-
-</div>
-
----
-
-## `08` — A LITTLE MORE
-
-I'm not trying to know everything.
-
-I'm trying to become **better than I was yesterday**.
-
-Every project is an opportunity to learn something new —  
-whether it's programming, design, problem solving, or simply learning how to finish what I started.
-
----
-
-<div align="center">
-
-### `LET'S BUILD SOMETHING.`
-
-<br>
-
-<a href="https://github.com/Milpaikece">
-<img src="https://img.shields.io/badge/GITHUB-Milpaikece-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Milpaikece&style=flat-square&color=2563eb&label=PROFILE+VIEWS"/>
-
-<br><br>
-
-<sub>Still learning. Still building. Still figuring things out.</sub>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f172a&height=100&section=footer"/>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+  <img src="./assets/hero-light.svg" alt="Terminal: Emilio a.k.a. Milpai, currently a software engineering student. Developer, video editor, creative stuff." width="100%">
+</picture>
+</p>
+
+## About
+
+I'm a software engineering student. I mostly work with Python, Flutter/Dart, and web projects. I also enjoy UI/UX, design, and video editing.
+
+## Projects
+
+| Project | Description | Tech |
+|:---|:---|:---|
+| Maze Game | A simple maze game | Python |
+| Clicker Game | A small clicker game | Python |
+| Tes Ruffier | A Ruffier fitness test calculator | Python |
+| Peminjaman Barang | A web-based item borrowing system | Laravel, Blade |
+| Flutter Projects | UI and mobile experiments | Flutter, Dart |
+
+## Tools
+
+<img src="https://skillicons.dev/icons?i=python,dart,flutter,html,css,js,php,laravel,git,github,vscode" alt="Python, Dart, Flutter, HTML, CSS, JavaScript, PHP, Laravel, Git, GitHub, VS Code">
+
+## GitHub activity
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Milpaikece&amp;show_icons=true&amp;rank_icon=github&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=e6edf3&amp;icon_color=58a6ff">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=Milpaikece&amp;show_icons=true&amp;rank_icon=github&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=1f2328&amp;icon_color=0969da">
+  <img src="https://github-stats-extended.vercel.app/api?username=Milpaikece&amp;show_icons=true&amp;rank_icon=github&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=1f2328&amp;icon_color=0969da" alt="GitHub stats" width="420">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Milpaikece&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=e6edf3&amp;icon_color=58a6ff">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Milpaikece&amp;layout=compact&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=1f2328&amp;icon_color=0969da">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs?username=Milpaikece&amp;layout=compact&amp;hide_border=true&amp;bg_color=ffffff&amp;title_color=0969da&amp;text_color=1f2328&amp;icon_color=0969da" alt="Most used languages" width="320">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Milpaikece/Milpaikece/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Milpaikece/Milpaikece/output/snake.svg">
+  <img src="https://raw.githubusercontent.com/Milpaikece/Milpaikece/output/snake.svg" alt="Snake eating my contribution graph" width="100%">
+</picture>
+</p>
